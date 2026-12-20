@@ -32,10 +32,10 @@ if not promoted in designer use a widget and later
 
     sound_path = os.path.join(self.resources, sound_file) if sound_file else None
     sound_set_path = os.path.join(self.resources, sound_set_file) if sound_set_file else None
-
+    appdata_local = os.path.dirname(self.resources)
     if self.alarmCOLOR == "":
         self.alarmCOLOR = None
-    self.ui.widget = AlarmClock(parent=self, theme="red", _24hformat=False, alarm_time="23:49", sound_file=sound_path, sound_set_file=sound_set_path)
+    self.ui.widget = AlarmClock(appdata_local=appdata_local, theme="red", _24hformat=False, alarm_time="23:49", sound_file=sound_path, sound_set_file=sound_set_path, parent=self)
 
     # self.ui.widget.setMinimumSize(QSize(50, 50))
     # self.ui.widget.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
