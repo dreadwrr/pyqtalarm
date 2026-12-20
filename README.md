@@ -1,8 +1,8 @@
 see also qt [pycalculator](https://github.com/dreadwrr/pycalculator/)
 
 # pyalarmclock
-10/14/2026<br>
-will be updated from my main application as any problems are identified
+12/19/2026<br>
+added local install path appdata_local which is used for default beep file <br><br>
 Tested on windows and linux<br>
 
 pyside6 alarm clock in 24 hour plus seconds and 12 hour with blink. 
