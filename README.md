@@ -48,6 +48,8 @@ also functions for returning alarm time as string to save and to change from 24 
 
 ![Alt text](https://i.imgur.com/ZSf7fZI.png) ![Alt text](https://i.imgur.com/EqF2tvP.png) <br>
 
+12/19/2026<br>
+added appdata_local for proper path of default beep file ect which is needed for different installations pyinstall ect. <br>
 10/14/2026<br>
 fixed inconsistent position when buttons are shown <br>
 07/24/2026<br>
